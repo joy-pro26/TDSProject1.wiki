@@ -1,4 +1,4 @@
-# Welcome to the TDSProject1 wiki!
+# Welcome to the TDS Project 1 wiki!
 
 In this repository, we present the study of Chicago-based GitHub users who possess over 100 followers. This study looks at their profiles and publicly available repositories. The purpose of this study is to examine their activities, contributions, and skills by systematically organizing the information by utilizing the GitHub API. 
 The data has been logically arranged in two files: users.csv - This file describes the profiles of users, which cover: 
